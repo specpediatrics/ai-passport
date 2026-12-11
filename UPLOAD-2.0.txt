@@ -1,0 +1,4 @@
+A&I Teaching Passport 2.0 — upload instructions
+Extract ZIP and upload the files at the root of specpediatrics/ai-passport. Replace same-named files. All files are flat, no folders. Existing PDFs and deck.css may be left in place.
+This package includes public forms 03–06 only; form 01, 02 and 07 links are intentionally excluded. Forms must be permissioned by the study team. QR codes open the original audience forms; codes are manually entered. No live forms settings or deployment were changed.
+Before study launch: check baseline confidence items, scores, required fields, branch paths and access permissions; test using nonresearch dummy responses and remove them per policy.
